@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this solution, please cite it as below."
+title: "Diffusivity and Crossover Law for a Walker on Independent Telegraph Sites (PC-90936)"
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+repository-code: "https://github.com/bochencs/pc90936-telegraph-landscape-diffusivity-crossover"

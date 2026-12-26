@@ -1,0 +1,2 @@
+Reflecting words checked 2046
+Rings checked 68 max absolute error 4.209982362723963e-11
